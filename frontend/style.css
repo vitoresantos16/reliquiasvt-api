@@ -1,0 +1,254 @@
+* {
+
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family:Arial, Helvetica, sans-serif;
+        color: white;        
+
+}
+
+body {
+
+        width: 100%;
+        height: 100vh;
+
+        padding-block: 100px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+        background-color: #233D4D;
+
+}
+
+button {
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        cursor: pointer;
+        outline: inherit;
+}
+
+.content {
+
+        height: 100%;
+        display: flex;
+        gap: 20px;
+
+}
+
+.bigthree1 {
+
+        padding: 20px;
+
+        height: 750px;
+        width: 660px;
+
+        background-color: #2d4e627c;
+
+        border: 2px solid #2d4e62;
+        border-radius: 10px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+
+}
+
+.lista-usuarios {
+
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        overflow-y: scroll      ;
+        scroll-behavior: smooth;
+
+        margin-block: 20px;
+
+}
+
+.atualizar-btn {
+
+        width: 25%;
+
+        padding-block: 5px;
+
+        border-radius: 10px;
+
+        font-weight: bold;
+
+        background-color: #62C370;
+
+        transition: all 0.1s ease-in-out;
+
+}
+
+.atualizar-btn:hover {
+
+        transform: scale(1.1);
+        
+}
+
+
+.usuario {
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+
+        padding: 10px;
+
+        border: 2px solid #38627cbb;
+        border-radius: 10px;
+
+        background-color: #2d4e62;
+
+}
+
+.delete-btn {
+
+        width: 30%;
+
+        padding-block: 5px;
+
+        border-radius: 10px;
+
+        background-color: #af1e2f;
+
+        font-weight: bold;
+
+        transition: all 0.1s ease-in-out;
+
+
+}
+
+.delete-btn:hover {
+
+        transform: scale(1.1);
+        
+}
+
+.usuario-title {
+
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+
+}
+
+.usuario-info {
+
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+
+}
+
+/* Cadastrar usuário: */
+
+.bigthree2 {
+
+        padding: 20px;
+
+        height: 750px;
+        width: 450px;
+
+        background-color: #2d4e627c;
+
+        border: 2px solid #2d4e62;
+        border-radius: 10px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+}
+
+#form-adicionar {
+
+        width: 80%;
+
+        margin-block: 50px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+
+}
+
+#form-adicionar input {
+
+        width: 100%;
+
+        padding: 15px;
+
+        border: 2px solid rgba(0, 0, 0, 0.25);
+        border-radius: 10px;
+
+        background-color: #2d4e62;
+
+}
+
+#form-adicionar input::placeholder {
+
+        transition: color 0.25s ease;
+
+}
+
+#form-adicionar input:hover::placeholder {
+
+        color: rgba(255, 255, 255, 0.1);
+
+}
+
+#form-adicionar button {
+
+        margin-top: 50px;
+
+        width: 30%;
+
+        padding: 10px;
+
+        font-weight: bold;
+
+        border-radius: 10px;
+
+        background-color: #62C370;
+
+        transition: all 0.1s ease-in-out;
+
+}
+
+#form-adicionar button:hover {
+
+        transform: scale(1.1);
+
+}
+
+.bigthree3 {
+
+        padding: 20px;
+
+        background-color: rgba(0, 0, 0, 0.05);
+        border: 2px solid rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+        height: 100%;
+        width: 500px;
+        font-size: 0.8em;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reliquias VT</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+</head>
+<body>
+        <div class="title">
+                <h1>Relíquias do Vt (Controle de Usuários/Estoque)</h1>
+        </div>
+        <div class="content">
+                <div class="bigthree1">
+                        <h2>Usuários cadastrados</h2>
+                        <div class="lista-usuarios">
+                        </div>
+                        <button onclick="carregarUsuarios()" class="atualizar-btn">
+                                <span>Atualizar</span>
+                        </button>
+                </div>
+
+                <div class="bigthree2">
+                        <h2>Adicionar usuário</h2>
+                        <form onsubmit="cadastrarUsuario(event)" id="form-adicionar">
+                                <input type="text" name="nome_usuario" placeholder="Nome de usuário" required>
+                                <input type="email" name="email" placeholder="Email" required>
+                                <input type="text" name="numero_celular" placeholder="Número de celular" required>
+                                <input type="password" name="senha" placeholder="Senha" required>
+                                <button type="submit">Adicionar</button>
+                        </form>
+                </div>
+
+                <div class="bigthree3">
+                        <h2>Controle de Estoque</h2>
+                        <p>W.I.P</p>
+                </div>
+
+        </div>
+</body>
+</html>
