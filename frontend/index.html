@@ -8,21 +8,27 @@
         <script src="script.js" defer></script>
 </head>
 <body>
-        <div class="title">
-                <h1>Relíquias do Vt (Controle de Usuários/Estoque)</h1>
+        <div class="header">
+                <h2>Relíquias do Vt (Controle de Usuários/Estoque)</h2>
+                <div class="header-navbar">
+                        <button class="nav-button" onclick="switchTab('users')">users</button>
+                        <button class="nav-button" onclick="switchTab('shoes')">shoes</button>
+                </div>
         </div>
         <div class="content">
-                <div class="bigthree1">
-                        <h2>Usuários cadastrados</h2>
-                        <div class="lista-usuarios">
+                <div id="users" class="tab-content active">
+                        <h3>Usuários cadastrados</h3>
+                        <div id="user-list">
                         </div>
                         <button onclick="carregarUsuarios()" class="atualizar-btn">
                                 <span>Atualizar</span>
                         </button>
+                        <button class="add-button" onclick="switchTab('add-user')">add user</button>
                 </div>
 
-                <div class="bigthree2">
-                        <h2>Adicionar usuário</h2>
+                <div id="add-user" class="tab-content">
+                        <button class="return-button" onclick="switchTab('users')">users</button>
+                        <h3>Adicionar usuário</h3>
                         <form onsubmit="cadastrarUsuario(event)" id="form-adicionar">
                                 <input type="text" name="nome_usuario" placeholder="Nome de usuário" required>
                                 <input type="email" name="email" placeholder="Email" required>
@@ -32,11 +38,15 @@
                         </form>
                 </div>
 
-                <div class="bigthree3">
-                        <h2>Controle de Estoque</h2>
-                        <p>W.I.P</p>
+                <div id="shoes" class="tab-content">
+                        <p>Estoque (W.I.P)</p>
+                        <button class="add-button" onclick="switchTab('add-shoe')">add shoe</button>
                 </div>
 
+                <div id="add-shoe" class="tab-content">
+                        <button class="return-button" onclick="switchTab('shoes')">shoes</button>
+                        <p>Adicionar Tênis (W.I.P)</p>
+                </div>
         </div>
 </body>
 </html>

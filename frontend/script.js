@@ -1,8 +1,14 @@
 const API_URL = 'http://localhost:8000/api';
 
+function switchTab(tabId) {
+                document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+                document.getElementById(tabId).classList.add('active');
+                if(tabId === 'lista') carregarUsuarios();
+        }
+
 async function carregarUsuarios() {
-        const lista = document.getElementsByClassName('lista-usuarios')[0];
-        lista.innerHTML = '<h2 class="1info">Carregando...</h2>'
+        const lista = document.getElementById('user-list');
+        lista.innerHTML = '<p class="lista-info">Carregando...</p>'
 
         try {
                 const response = await fetch(`${API_URL}/lista_usuarios`);
@@ -12,7 +18,7 @@ async function carregarUsuarios() {
                 console.log('Usuários carregados:', usuarios);
 
                 if (usuarios.length === 0) {
-                        lista.innerHTML = '<h2 class="1info">Nenhum usuário encontrado.</h2>'
+                        lista.innerHTML = '<h2 class="lista-info">Nenhum usuário encontrado.</h2>'
                 }
                 lista.innerHTML = usuarios.map(user => {
                         return `
@@ -32,18 +38,18 @@ async function carregarUsuarios() {
                 }).join('');
 
         } catch (error) {
-        lista.innerHTML = `<div class="col-span-full text-center py-10 text-red-500 bg-red-50 rounded-lg">Erro ao carregar dados. Verifique se o servidor Python (api.py) está rodando.</div>`;
+        lista.innerHTML = `<div class="lista-info">Erro ao carregar dados. Verifique se o servidor Python (api.py) está rodando.</div>`;
         console.error(error);
         }
 }
 
- function arquivoParaBase64(file) {
-    return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.readAsDataURL(file);
-        reader.onload = () => resolve(reader.result);
-        reader.onerror = error => reject(error);
-    });
+function arquivoParaBase64(file) {
+        return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.readAsDataURL(file);
+                reader.onload = () => resolve(reader.result);
+                reader.onerror = error => reject(error);
+        });
 }
 
 async function cadastrarUsuario(event) {
