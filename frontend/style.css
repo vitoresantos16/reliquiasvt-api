@@ -1,35 +1,37 @@
+/* Pré-config. */
+
 :root {
 
-        --white : #FAF9F6        ;
-        --black : #000010        ;
-        --teal  : #47BFD7        ;
-        --red   : #A20021        ;
+        --blue-darker   : #237FB2       ;
+        --blue-midtone  : #339DD7       ;
+        --blue-lighter  : #5FB2E0       ;
+        --blue-bg       : #D9EDF7       ;
+        --off-white     : #FAF9F6       ;
+        --black         : #0B2837       ;
 
 }
 
 * {
 
-        padding         : 0;
-        margin          : 0;
-        box-sizing      : border-box;
-        font-family     : Georgia, 'Times New Roman', Times, serif;
-        color           : var(--black);      
+        padding         : 0                             ;
+        margin          : 0                             ;
+        box-sizing      : border-box                    ;
+        font-family     : Arial, Helvetica, sans-serif  ;
+        color           : var(--black)                  ;      
 
+}
+
+button {
+        background: none        ;
+        color: inherit          ;
+        border: none            ;
+        padding: 0              ;
+        font: inherit           ;
+        cursor: pointer         ;
+        outline: inherit        ;
 }
 
 /* Abas */
-
-.tab-content {
-        
-        display         : none;
-        
-}
-
-.tab-content.active {
-        
-        display         : block;
-        
-}
 
 .tab-content { 
 
@@ -37,10 +39,11 @@
         animation: fadeIn 0.3s ease-in-out;
         
 }
+
 .tab-content.active {
-
-        display: block; 
-
+        
+        display         : flex;
+        
 }
 
 @keyframes fadeIn { 
@@ -49,16 +52,20 @@
 
 }
 
+/* Body */
+
 body {
 
         width: 100vw;
+
+        padding: 10px 10px 0px 10px;
 
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
 
-        background-color: var(--white);
+        background-color: var(--blue-bg);
 
 }
 
@@ -67,27 +74,78 @@ body {
 .header {
 
         height: fit-content             ;
-        width: 100vw                    ;
+        width: 100%                    ;
 
-        padding: 20px 300px 20px 300px  ;
+        padding: 20px 100px 20px 100px  ;
         
-        background-color: var(--teal)   ;
+        margin-bottom: 50px;
+
+        border-radius: 100px;
+
+        background-color: var(--blue-midtone)   ;
 
         display: flex                   ;
         align-items: center             ;
-        justify-content: space-between;
+        justify-content: space-between  ;
 
 }
 
 .header-navbar {
 
         display: flex;
-        gap: 50px;
+        gap: 20px;
 
 }
 
+/* Botões navegação (header) */
+
 .nav-button {
 
+        min-width: 120px;
 
+        border-radius: 100px;
+        padding: 10px;
+
+}
+
+#nav-shoe {
+
+        font-weight: bold;
+
+        color: var(--blue-bg);
+        background-color: var(--black);
+
+}
+
+#users {
+
+        width: 100%;
+
+        padding: 20px;
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+        border: 0.5px solid var(--blue-midtone);
+
+}
+
+#user-list {
+
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        overflow-y: auto;
+        
+}
+
+#usuario {
+
+        background-color: var(--blue-lighter);
+
+        padding: 20px;
 
 }

@@ -22,17 +22,17 @@ async function carregarUsuarios() {
                 }
                 lista.innerHTML = usuarios.map(user => {
                         return `
-                                <div class="usuario">
-                                        <div class="usuario-title">
-                                                <h3>ID: ${user.id_usuario}</h3>
-                                                <h3>User: ${user.nome_usuario}</h3>
+                                <div id="usuario">
+                                        <div id="usuario-title">
+                                        <h3>${user.nome_usuario}</h3>
                                         </div>
-                                        <div class="usuario-info">
-                                                <p>E-mail: ${user.email}</p>
-                                                <p>Número: ${user.numero_celular}</p>
-                                                <p>Senha: ${user.senha}</p>
+                                        <div id="usuario-info">
+                                                <p>#${user.id_usuario}</p>
+                                                <p>${user.email}</p>
+                                                <p>${user.numero_celular}</p>
+                                                <p>${user.senha}</p>
                                         </div>
-                                        <button class="delete-btn" onclick="deletarUsuario(${user.id_usuario})">Deletar</button>
+                                        <button id="delete-btn" onclick="deletarUsuario(${user.id_usuario})">Deletar</button>
                                 </div>
                         `
                 }).join('');

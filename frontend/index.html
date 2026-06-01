@@ -9,10 +9,10 @@
 </head>
 <body>
         <div class="header">
-                <h2>Relíquias do Vt (Controle de Usuários/Estoque)</h2>
+                <h2>Reliquias do Vt (Controle de Usuários/Estoque)</h2>
                 <div class="header-navbar">
-                        <button class="nav-button" onclick="switchTab('users')">users</button>
-                        <button class="nav-button" onclick="switchTab('shoes')">shoes</button>
+                        <button id="nav-user" class="nav-button" onclick="switchTab('users')">Usuários</button>
+                        <button id="nav-shoe" class="nav-button" onclick="switchTab('shoes')">Estoque</button>
                 </div>
         </div>
         <div class="content">
@@ -20,10 +20,12 @@
                         <h3>Usuários cadastrados</h3>
                         <div id="user-list">
                         </div>
-                        <button onclick="carregarUsuarios()" class="atualizar-btn">
-                                <span>Atualizar</span>
-                        </button>
-                        <button class="add-button" onclick="switchTab('add-user')">add user</button>
+                        <div id="users-btns">
+                                <button onclick="carregarUsuarios()" class="atualizar-btn">
+                                        <span>Atualizar</span>
+                                </button>
+                                <button class="add-button" onclick="switchTab('add-user')">Adicionar Usuário</button>     
+                        </div>
                 </div>
 
                 <div id="add-user" class="tab-content">
