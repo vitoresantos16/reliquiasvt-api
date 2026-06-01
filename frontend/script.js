@@ -25,14 +25,14 @@ async function carregarUsuarios() {
                                 <div id="usuario">
                                         <div id="usuario-title">
                                         <h3>${user.nome_usuario}</h3>
+                                        <p>#${user.id_usuario}</p>
                                         </div>
                                         <div id="usuario-info">
-                                                <p>#${user.id_usuario}</p>
                                                 <p>${user.email}</p>
                                                 <p>${user.numero_celular}</p>
                                                 <p>${user.senha}</p>
                                         </div>
-                                        <button id="delete-btn" onclick="deletarUsuario(${user.id_usuario})">Deletar</button>
+                                        <button id="delete-btn" onclick="deletarUsuario(${user.id_usuario})">Excluir</button>
                                 </div>
                         `
                 }).join('');

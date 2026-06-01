@@ -65,7 +65,7 @@ body {
         justify-content: center;
         align-items: center;
 
-        background-color: var(--blue-bg);
+        background-color: var(--off-white);
 
 }
 
@@ -73,7 +73,7 @@ body {
 
 .header {
 
-        height: fit-content             ;
+        height: fit-content            ;
         width: 100%                    ;
 
         padding: 20px 100px 20px 100px  ;
@@ -120,22 +120,21 @@ body {
 #users {
 
         width: 100%;
-
-        padding: 20px;
+        height: 80vh;
 
         flex-direction: column;
-        justify-content: center;
+        justify-content: space-between;
         align-items: center;
         gap: 20px;
-
-        border: 0.5px solid var(--blue-midtone);
 
 }
 
 #user-list {
 
-        display: flex;
-        flex-direction: column;
+        max-height: 625px;
+
+        display: grid;
+        grid-template-columns: auto auto auto auto;
         gap: 10px;
 
         overflow-y: auto;
@@ -144,8 +143,57 @@ body {
 
 #usuario {
 
-        background-color: var(--blue-lighter);
+        min-width: 250px;
+        min-height: 175px;
+
+        border-radius: 10px;
+
+        background-color: var(--blue-bg);
 
         padding: 20px;
+
+        display: flex;
+        flex-direction: column;
+
+}
+
+#delete-btn {
+
+        background-color: rgb(209, 97, 97);
+
+}
+
+#users-btns {
+
+        display: flex;
+        gap: 15px;
+
+}
+
+#users-btns button {
+
+        padding: 10px;
+        
+        border-radius: 10px;
+
+}
+
+#atualizar-btn {
+
+        background-color: var(--blue-lighter);
+
+}
+
+#adicionar-btn {
+
+        background-color: var(--blue-lighter);
+        
+}
+
+/* Aba: Adicionar Usuário */
+
+#add-user {
+
+        flex-direction: column;
 
 }
